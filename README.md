@@ -11,7 +11,7 @@ Grab the latest `Maple.exe` from [Releases](https://github.com/Roughmale/Maple/r
 - Put `Maple.exe` anywhere you like and double-click it.
 - On first run Maple creates an empty `Maple` folder next to the exe (`data.json`, `setting.json`, `Backup`, `icons`, `Tools`, `log.txt`). It does **not** scan your disk or import anything automatically — your panel starts empty.
 - Drag & drop apps, shortcuts or folders onto the panel to add items; right-click an item for its full menu (edit, icon, hotkey, open with, and more).
-- Optional spare icons live in `Maple\icons\` (the icon library) and can be picked in Settings → Program Icon.
+- Three built-in icons are embedded in `Maple.exe` and placed in `Maple\icons\` on first run. Pick one directly in Settings → Program Icon (or browse for your own ico / png / jpg / bmp).
 
 ## Requirements
 
