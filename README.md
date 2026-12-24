@@ -1,2 +1,38 @@
 # Maple
-Maple release channel (README + update.json only; source code is not published)
+
+Maple is a lightweight, portable Windows launcher: a tabbed quick-launch panel for your portable apps, with an optional built-in system-information overlay (CPU, memory, GPU, disk, network). Pure Win32 + GDI, single portable exe, no installation, no runtime dependencies.
+
+## Download
+
+Grab the latest `Maple.exe` from [Releases](https://github.com/Roughmale/Maple/releases/latest).
+
+## First run
+
+- Put `Maple.exe` anywhere you like and double-click it.
+- Maple stores its own data in a `Maple` folder next to the exe (`data.json`, `setting.json`, `Backup`, `icons`, `Tools`, `log.txt`). The original Lily files are only read once on first import and never modified.
+- Drag & drop apps, shortcuts or folders onto the panel to add items; right-click an item for its full menu (edit, icon, hotkey, open with, and more).
+- Optional spare icons live in `Maple\icons\` (the icon library) and can be picked in Settings → Program Icon.
+
+## Requirements
+
+- Windows 10 / 11 (x64)
+- No .NET / runtime needed
+
+## Update
+
+Right-click the tray icon (or the panel) → **Check for Updates**. Maple reads `update.json` from this repo, asks for confirmation, downloads the new exe, verifies its SHA256 before replacing itself and restarts. Auto-check runs at startup and every 24 hours; you can turn it off in Settings → **Auto-check updates**.
+
+## Settings
+
+- Title text & title colour, custom program icon (ico / png / jpg / bmp)
+- Panel window / accent / status-bar colours
+- Per-group and per-tab text colours and fonts (with reset to default)
+- Tray left-click popup position: bottom-right corner or last position
+- After launching an app: close the panel automatically or keep it open
+- Language: Simplified Chinese / English
+- Screenshot hotkey (system-info tools), system-info visibility
+- Item analysis: double-click the panel status bar (or right-click → Item Analysis) to list redirected / missing items
+
+## Note
+
+This repository is only a release channel (`README.md` + `update.json`). Source code is not published here.
