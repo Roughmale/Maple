@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.2",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.2/Maple.exe",
-    "sha256":  "2ae2222527fef2b2e516928e8c265ef27afe3e9655557ef20ede40d022e1ba9c",
-    "notes":  "Built-in icon library is now embedded in Maple.exe: three ready-to-use icons (Electric Maple, Holo Gold Maple, Letter M) are extracted to Maple\\icons on first run and can be picked directly in Settings \u003e Program Icon. Removed the orange vertical marker from panel items. Recommended update."
+    "version":  "1.0.3",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.3/Maple.exe",
+    "sha256":  "0ce4b40e44b9995a3592fca0c03f48b5a27c2d2c826ddb3ad7d2016ec658fde6",
+    "notes":  "Settings \u003e Program Icon now opens the file picker directly in Maple\\icons (the three optional icons are still unpacked there on first run). Default program icon is now the green M matching the exe. Added per-tab icon size (default/large/medium/small), view mode (default/list/icons) and batch actions (multi-select, copy/move, desktop shortcut, text color, delete) via the left tab right-click menu. The main panel no longer shows a taskbar button; use the tray icon. Recommended update."
 }
