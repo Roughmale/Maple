@@ -9,7 +9,8 @@ Grab the latest `Maple.exe` from [Releases](https://github.com/Roughmale/Maple/r
 ## First run
 
 - Put `Maple.exe` anywhere you like and double-click it.
-- On first run Maple creates an empty `Maple` folder next to the exe (`data.json`, `setting.json`, `Backup`, `icons`, `Tools`, `log.txt`). It does **not** scan your disk or import anything automatically — your panel starts empty.
+- On first run Maple creates an empty `Maple` folder next to the exe (`data.json`, `setting.json`, `Backup`, `icons`, `App`, `log.txt`). It does **not** scan your disk or import anything automatically — your panel starts empty.
+- Put your portable apps under `Maple\App\`; items dropped from there are stored with relative `/APP/...` paths so the whole folder stays portable.
 - Drag & drop apps, shortcuts or folders onto the panel to add items; right-click an item for its full menu (edit, icon, hotkey, open with, and more).
 - Three optional icons are embedded in `Maple.exe` and placed in `Maple\icons\` on first run. Settings → Program Icon opens a file dialog in that folder, where you can pick one or browse for your own ico / png / jpg / bmp.
 
@@ -29,7 +30,8 @@ Right-click the tray icon (or the panel) → **Check for Updates**. Maple reads 
 - Per-group and per-tab text colours and fonts (with reset to default)
 - Tray left-click popup position: bottom-right corner or last position
 - After launching an app: close the panel automatically or keep it open
-- Per-tab icon size (default / large / medium / small), view mode (default / list / icons) and batch actions (multi-select, copy/move, shortcut, text color, delete) via right-click on a left-hand tab
+- Resizable borderless main panel (drag any edge or corner; right-click -> Lock window size freezes the size) — size and position are remembered
+- Per-tab icon size (default / large / medium / small), view mode (default / list / icons) and batch actions (multi-select, copy/move, shortcut, text color, delete) via right-click on the panel or a left-hand tab
 - Language: Simplified Chinese / English
 - Screenshot hotkey (system-info tools), system-info visibility
 - Item analysis: double-click the panel status bar (or right-click → Item Analysis) to list redirected / missing items
