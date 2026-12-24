@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.1",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.1/Maple.exe",
-    "sha256":  "b5254251b1e12ca8dd2489eb5c0f61b5c4b3323594d9561c42906ef1b7eba35b",
-    "notes":  "Fresh installs now start with an empty panel: Maple creates a clean Maple folder and never scans your disk or auto-imports data. Add apps by dragging and dropping them onto the panel. Recommended update for all v1.0.0 users."
+    "version":  "1.0.2",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.2/Maple.exe",
+    "sha256":  "2ae2222527fef2b2e516928e8c265ef27afe3e9655557ef20ede40d022e1ba9c",
+    "notes":  "Built-in icon library is now embedded in Maple.exe: three ready-to-use icons (Electric Maple, Holo Gold Maple, Letter M) are extracted to Maple\\icons on first run and can be picked directly in Settings \u003e Program Icon. Removed the orange vertical marker from panel items. Recommended update."
 }
