@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.3",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.3/Maple.exe",
-    "sha256":  "0ce4b40e44b9995a3592fca0c03f48b5a27c2d2c826ddb3ad7d2016ec658fde6",
-    "notes":  "Settings \u003e Program Icon now opens the file picker directly in Maple\\icons (the three optional icons are still unpacked there on first run). Default program icon is now the green M matching the exe. Added per-tab icon size (default/large/medium/small), view mode (default/list/icons) and batch actions (multi-select, copy/move, desktop shortcut, text color, delete) via the left tab right-click menu. The main panel no longer shows a taskbar button; use the tray icon. Recommended update."
+    "version":  "1.0.4",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.4/Maple.exe",
+    "sha256":  "31ffa280072ad72b882be8a29245ed9138301710880f31153e07029603d1b5bf",
+    "notes":  "Portable apps now live in Maple\\App with relative /APP/... paths. Fresh installs create Maple\\App; existing Maple\\Tools folders and /TOOLS data paths are migrated automatically. The borderless main panel can now be resized by dragging any edge or corner (Lock window size disables resizing) and remembers its size. Icon Size, View Mode and Batch Actions are now also in the main panel right-click menu; removed Check for Updates, Settings, Exit, language switch, screen extensions and icon library manager from that menu (direct Screenshot added). Recommended update."
 }
