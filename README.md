@@ -30,6 +30,7 @@ Right-click the tray icon (or the panel) → **Check for Updates**. Maple reads 
 - Per-group and per-tab text colours and fonts (with reset to default)
 - Tray left-click popup position: bottom-right corner or last position
 - After launching an app: close the panel automatically or keep it open
+- Start with Windows: start minimized to the tray at logon (current user, tied to the exe path)
 - Resizable borderless main panel (drag any edge or corner; right-click -> Lock window size freezes the size) — size and position are remembered
 - Per-tab icon size (default / large / medium / small), view mode (default / list / icons) and batch actions (multi-select, copy/move, shortcut, text color, delete) via right-click on the panel or a left-hand tab
 - Language: Simplified Chinese / English
