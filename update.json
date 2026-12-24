@@ -1,0 +1,6 @@
+{
+    "version":  "1.0.0",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.0/Maple.exe",
+    "sha256":  "db6c3d8672c3990521a79bf8ef859ac28a8cbebf06fd26000d333b91ff2e5291",
+    "notes":  "First public release: Maple portable launcher combining a Lily-compatible tabbed icon panel with a built-in system-info overlay. Includes drag and drop items, full item context menu and editor, item analysis (redirected / missing), title and per-group/tab colors and fonts, tray popup position, launch behavior, status bar colors, icon library, Simplified Chinese / English switch and built-in self-update."
+}
