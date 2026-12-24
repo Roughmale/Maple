@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.5",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.5/Maple.exe",
-    "sha256":  "a4c2ae67298d38676309fc7436dab3d40d5ca0dfddce850c557f0607496ed14b",
-    "notes":  "Added Start with Windows in Settings \u003e After Launch: when enabled, Maple starts minimized to the tray at logon. The option writes the current user\u0027s Run entry with --autostart, is tied to the current exe path, and can be turned off at any time. English label and README updated."
+    "version":  "1.0.6",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.6/Maple.exe",
+    "sha256":  "d425e5381590631489851c8bbd533809ae11a3364e957cce19a4efab4ba42b7b",
+    "notes":  "Moved the Start with Windows checkbox to the right of the System Info buttons and renamed the After Launch section to After Clicking an App (English label updated as well). No behavior changes."
 }
