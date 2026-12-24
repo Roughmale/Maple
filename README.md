@@ -9,7 +9,7 @@ Grab the latest `Maple.exe` from [Releases](https://github.com/Roughmale/Maple/r
 ## First run
 
 - Put `Maple.exe` anywhere you like and double-click it.
-- Maple stores its own data in a `Maple` folder next to the exe (`data.json`, `setting.json`, `Backup`, `icons`, `Tools`, `log.txt`). The original Lily files are only read once on first import and never modified.
+- On first run Maple creates an empty `Maple` folder next to the exe (`data.json`, `setting.json`, `Backup`, `icons`, `Tools`, `log.txt`). It does **not** scan your disk or import anything automatically — your panel starts empty.
 - Drag & drop apps, shortcuts or folders onto the panel to add items; right-click an item for its full menu (edit, icon, hotkey, open with, and more).
 - Optional spare icons live in `Maple\icons\` (the icon library) and can be picked in Settings → Program Icon.
 
