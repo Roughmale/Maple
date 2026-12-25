@@ -37,7 +37,7 @@ Right-click the tray icon (or the panel) → **Check for Updates**. Maple reads 
 - Language: Simplified Chinese / English
 - Screenshot hotkey (system-info tools), system-info visibility
 - Item analysis: double-click the panel status bar (or right-click → Item Analysis) to list redirected / missing items
-- WebDAV sync: sync items, settings and icons across computers (optionally the `App` folder too). Sync runs on startup, on exit, or manually via **Sync Now**; conflicts pick the newer file and keep backups under `Maple\Backup\sync`. The WebDAV password is encrypted with Windows DPAPI and is never uploaded with `setting.json`
+- WebDAV sync: sync items, settings and icons across computers (optionally the `App` folder too). Sync runs on startup, on exit, or manually via **Sync Now**, with live progress and transfer speed (MB/s or KB/s) shown in the panel status bar; conflicts pick the newer file and keep backups under `Maple\Backup\sync`. The WebDAV password is encrypted with Windows DPAPI and is never uploaded with `setting.json`
 
 ## Note
 
