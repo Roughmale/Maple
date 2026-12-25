@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.8",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.8/Maple.exe",
-    "sha256":  "801aa873abe363e0a4de9017aeb85a8058835ac55f56a025264c167c496e301e",
-    "notes":  "Restored the compact tray menu header (the widened owner-drawn header is gone). WebDAV sync status now appears at the end of the main panel status bar, only when WebDAV is configured, with per-item progress and current transfer speed shown as MB/s (or KB/s below 1 MB/s)."
+    "version":  "1.0.9",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.9/Maple.exe",
+    "sha256":  "06cf8e5c0229c583383012b53bb0f87630bebd13a1493b2b2d3aa1c9a8e07710",
+    "notes":  "Fixed WebDAV sync issues from 1.0.8: quitting during a slow sync no longer freezes (the window closes immediately and in-flight uploads abort safely through a temporary .davpart file + MOVE). Added Stop Sync in the WebDAV dialog, and the Settings button switches to Stop Sync while running, so a slow sync can be cancelled before switching to another WebDAV server; saving a changed URL or credentials also stops the old sync. Progress now shows item count, current-file percentage and live transfer speed, refreshed while syncing."
 }
