@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.10",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.10/Maple.exe",
-    "sha256":  "a9f8b2c273dec7c5c1ca6a3534f73ddf3879655dee827ac77725bdf883543e4b",
-    "notes":  "WebDAV sync now shows an overall progress percentage (based on planned transfer bytes) instead of file counts or per-file percentage; the scanning phase is cancellable and shows scanning state. Uploads use 8 KB chunks for smoother progress and speed on slow connections. Swapped the Stop Sync and Close buttons in the WebDAV dialog (Stop Sync is now before Close)."
+    "version":  "1.0.11",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.11/Maple.exe",
+    "sha256":  "32a2518516c9aee92eaa18acb2dad8a4eca9b407c59124987313461f56ca81e9",
+    "notes":  "Urgent fix for WebDAV sync data loss: App sync never deletes files automatically anymore. If a file is missing on the remote side it is re-uploaded from local; if missing locally it is restored from remote. A failed or incomplete remote folder listing (network/auth/HTTP error) now aborts the App sync instead of treating files as deleted. Files previously removed by sync were backed up under Maple\\Backup\\sync\\\u003ctimestamp\u003e\\local\\App and can be copied back."
 }
