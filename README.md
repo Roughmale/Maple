@@ -11,7 +11,7 @@ Grab the latest `Maple.exe` from [Releases](https://github.com/Roughmale/Maple/r
 - Put `Maple.exe` anywhere you like and double-click it.
 - On first run Maple creates an empty `Maple` folder next to the exe (`data.json`, `setting.json`, `Backup`, `icons`, `App`, `log.txt`). It does **not** scan your disk or import anything automatically — your panel starts empty.
 - Put your portable apps under `Maple\App\`; items dropped from there are stored with relative `/APP/...` paths so the whole folder stays portable.
-- Drag & drop apps, shortcuts or folders onto the panel to add items; right-click an item for its full menu (edit, icon, hotkey, open with, and more).
+- Drag & drop apps, shortcuts or folders onto the panel to add items; right-click an item for its full menu (edit, icon, hotkey, open with, and more). Right-click empty panel space and choose **Add Item...** to pick files from disk.
 - Three optional icons are embedded in `Maple.exe` and placed in `Maple\icons\` on first run. Settings → Program Icon opens a file dialog in that folder, where you can pick one or browse for your own ico / png / jpg / bmp.
 
 ## Requirements
@@ -26,8 +26,9 @@ Right-click the tray icon (or the panel) → **Check for Updates**. Maple reads 
 ## Settings
 
 - Title text & title colour, custom program icon (ico / png / jpg / bmp)
-- Panel window / accent / status-bar colours
+- Panel window and accent colours
 - Per-group and per-tab text colours and fonts (with reset to default)
+- Status bar text style: text colour, warning colour and font, with live preview and reset
 - Tray left-click popup position: bottom-right corner or last position
 - After clicking an app: close the panel automatically or keep it open
 - Start with Windows: start minimized to the tray at logon (current user, tied to the exe path)
@@ -36,6 +37,7 @@ Right-click the tray icon (or the panel) → **Check for Updates**. Maple reads 
 - Language: Simplified Chinese / English
 - Screenshot hotkey (system-info tools), system-info visibility
 - Item analysis: double-click the panel status bar (or right-click → Item Analysis) to list redirected / missing items
+- WebDAV sync: sync items, settings and icons across computers (optionally the `App` folder too). Sync runs on startup, on exit, or manually via **Sync Now**; conflicts pick the newer file and keep backups under `Maple\Backup\sync`. The WebDAV password is encrypted with Windows DPAPI and is never uploaded with `setting.json`
 
 ## Note
 
