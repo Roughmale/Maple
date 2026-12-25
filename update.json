@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.11",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.11/Maple.exe",
-    "sha256":  "32a2518516c9aee92eaa18acb2dad8a4eca9b407c59124987313461f56ca81e9",
-    "notes":  "Urgent fix for WebDAV sync data loss: App sync never deletes files automatically anymore. If a file is missing on the remote side it is re-uploaded from local; if missing locally it is restored from remote. A failed or incomplete remote folder listing (network/auth/HTTP error) now aborts the App sync instead of treating files as deleted. Files previously removed by sync were backed up under Maple\\Backup\\sync\\\u003ctimestamp\u003e\\local\\App and can be copied back."
+    "version":  "1.0.12",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.12/Maple.exe",
+    "sha256":  "8c657dc65f7eeab748110f177ab8563399ace4dccaf1744eff2c8f74c57679b8",
+    "notes":  "Reworked WebDAV sync: automatic sync on startup/exit now only handles settings, data.json and icons (fast, seconds). App software is synced manually via Sync Now when Sync app packs is checked: only exe files referenced by data.json are considered, each exe\u0027s own folder is deduplicated and zipped into AppPacks/packs/\u003chash\u003e.zip with an index at AppPacks/index.json. Temporary zips live only under Maple\\syncCache and are deleted right after upload/extraction; sync never deletes files. Tested two-PC flow: A uploads pack, B downloads and extracts to Maple\\App."
 }
