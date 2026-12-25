@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.7",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.7/Maple.exe",
-    "sha256":  "d041096f6414a3e3ee5449f49e3681e869cb78366d09f8e758992527492f2708",
-    "notes":  "New: WebDAV sync (Settings \u003e WebDAV Sync) keeps items, settings and icons in sync across computers, optionally including the App folder. Sync runs on startup, on exit or manually, keeps backups of overwritten files, encrypts the WebDAV password with Windows DPAPI and never uploads it. Added a Status Bar Text Style dialog (text colour, warning colour, font and live preview) under Panel Text Styles, and Add Item... in the main panel right-click menu."
+    "version":  "1.0.8",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.8/Maple.exe",
+    "sha256":  "801aa873abe363e0a4de9017aeb85a8058835ac55f56a025264c167c496e301e",
+    "notes":  "Restored the compact tray menu header (the widened owner-drawn header is gone). WebDAV sync status now appears at the end of the main panel status bar, only when WebDAV is configured, with per-item progress and current transfer speed shown as MB/s (or KB/s below 1 MB/s)."
 }
