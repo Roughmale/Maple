@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.13",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.0.13/Maple.exe",
-    "sha256":  "68a9b63e7a4715b9569e9bf68321faf03e3635c6902cb6b9e279897c55b97d2c",
-    "notes":  "WebDAV app pack sync reworked: shared category/parent folders (such as numbered category folders and backup folders) are never zipped as a whole anymore; loose exes dropped into them are packed as single-file packs, while dedicated program folders are still zipped with their subfolders. Packs are now built and uploaded one by one (or downloaded and extracted one by one) so progress and speed update continuously, e.g. Uploading pack 2/5 ... 20%. Nested folders that are packed on their own are excluded from parent packs so no file is uploaded twice, and unreferenced folders are never uploaded. Sync still never deletes files."
+    "version":  "1.1.0",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.1.0/Maple.exe",
+    "sha256":  "8a3fc217598b468282c7bae42c2e154fa5127f70679a9df6a5633c8c4b3094bc",
+    "notes":  "Major WebDAV sync update. Shared category and parent folders (numbered category folders, backup folders) are never zipped as a whole; loose exes dropped into them are packed as single-file packs, while dedicated program folders are still zipped with their subfolders. Packs are built and uploaded one by one (or downloaded and extracted one by one) with continuous progress and speed updates, nested folders that are packed on their own are excluded from parent packs so no file is uploaded twice, and unreferenced folders are never uploaded. Sync still never deletes files. Added Delete Account Info in the WebDAV dialog to clear the saved URL, username and password (and local sync state). The main panel status bar now shows sync text and speed only while a sync is actually running; the final result stays in the WebDAV dialog and Settings page."
 }
