@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.3",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.2.3/Maple.exe",
-    "sha256":  "3699e72a2181c33929369245b2b7d19fcd62b7bd6b152a9e4cd24855f6056975",
-    "notes":  "Fix cloud backup listing on WebDAV servers that add an iscollection property to every file (e.g. cstcloud): the PROPFIND parser treated the word collection inside iscollection as a folder marker, so all remote files were classified as folders and every remote folder looked empty (backup always planned to upload everything, Restore from Cloud always showed 0 backups). Directory entries are now detected only from a collection element inside resourcetype. Verified against the real account: an existing 80-item / 59-pack backup now appears in Restore from Cloud with its skipped-pack note, and its packs/icons match so they will be reused instead of re-uploaded. Also includes: backup keeps going when one pack fails (lists reasons, asks to skip or cancel), built-in uncompressed ZIP fallback when Windows tar crashes, manifest upload reconnect+retry, folders requested with trailing slash first, startup always hidden to tray (second launch quiet), instant desktop info block via local cache."
+    "version":  "1.2.4",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.2.4/Maple.exe",
+    "sha256":  "49e921c284d628a7a401010ab12eaef58c17b2748e4da9ece74a3d0bdf2bcb45",
+    "notes":  "Restore window can now be closed at any time. While a restore is running, clicking the window close button (X) or the Close button no longer waits for the current download/extract: the restore is cancelled in the background and the window closes immediately; the status line and log then report that the restore was cancelled and settings were not changed. Previously the dialog stayed open until the background thread stopped, which could take a long time during large downloads or extraction."
 }
