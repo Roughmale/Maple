@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.4",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.2.4/Maple.exe",
-    "sha256":  "49e921c284d628a7a401010ab12eaef58c17b2748e4da9ece74a3d0bdf2bcb45",
-    "notes":  "Restore window can now be closed at any time. While a restore is running, clicking the window close button (X) or the Close button no longer waits for the current download/extract: the restore is cancelled in the background and the window closes immediately; the status line and log then report that the restore was cancelled and settings were not changed. Previously the dialog stayed open until the background thread stopped, which could take a long time during large downloads or extraction."
+    "version":  "1.2.5",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.2.5/Maple.exe",
+    "sha256":  "b9e6285f800434550b04802dcf3faef9506386f4d322aa2383ceff50e16098ea",
+    "notes":  "Closing the Settings window no longer interrupts cloud backup or restore. Cloud dialogs (backup confirmation, restore window, WebDAV settings) are now owned by the hidden main window instead of the Settings window, so closing Settings leaves them open and operations keep running; the confirm dialog stays if Settings is closed, the restore window keeps downloading/restoring to completion and its backup list refreshes automatically when the operation ends. The tray right-click menu now has cloud controls: it shows the live cloud status and speed while a task runs, Backup to Cloud (becomes Stop Backup while running), and Restore from Cloud (while a restore runs the item opens or reopens the restore window showing progress and Stop). Closing the restore window during a restore still closes immediately and cancels the restore in the background. Restoring while the window was reopened now shows a restore-in-progress placeholder instead of the empty-cloud message."
 }
