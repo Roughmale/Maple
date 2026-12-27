@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.7",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.2.7/Maple.exe",
-    "sha256":  "20a81f7e42ed61adae71d363fb242f2a893ed020348d30d3bde1486e49999b81",
-    "notes":  "Fix restore hanging forever when a download stalls (e.g. stuck at 2% for half an hour). Added a network watchdog that aborts the active HTTP request after 45 seconds with no data transfer, and rewrote the pack/icon downloader to verify received bytes and resume interrupted downloads with HTTP Range: the partial file is kept, a retry reconnects and continues from where it stopped (server ignoring Range restarts safely from zero), progress includes previously downloaded bytes. Restore now retries a failed package up to 4 times per package with clear log lines and status text, and only then reports a download failure. In a simulated stall-after-half test the watchdog fired at 45 s, the second request resumed with Range, and restore finished in 48 s with all files identical."
+    "version":  "1.2.8",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.2.8/Maple.exe",
+    "sha256":  "1b9453249e4f8b6bc7992c61379d0dc37d63c2ade3c9f74f4e4c189d60810af6",
+    "notes":  "Tray menu cloud status is now ultra compact (only \u0027cloud: backing up N%\u0027 / \u0027cloud: restoring N%\u0027 or plain text) and no longer stretches the menu; speed moved into the restore window status line and the Settings cloud status line. Found and fixed the real cause of large pack downloads being cut around 1 GB: the WinHTTP 180 second receive timeout was too short for a 1.2 GB pack (cut it and the retry restarted because cstcloud does not support HTTP Range). Receive timeout raised to 30 minutes while the 45 second no-data watchdog still aborts truly stalled connections; downloader logs when a server ignores Range and restarts from zero; error messages now show readable sizes; each pack is retried up to 8 times."
 }
