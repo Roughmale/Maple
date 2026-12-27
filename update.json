@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.6",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.2.6/Maple.exe",
-    "sha256":  "60db1be21a426e62e2673915f53a67a737197ef65c4352d4a54b886886be11a9",
-    "notes":  "Closing the restore window no longer cancels the restore. The close button (X) or the Close button now only closes the window; a running restore continues in the background to completion (download, extract, overwrite, apply settings) and reports its result in the status line and log. To actually stop a restore use the Stop button inside the restore window or the Stop Restore button in Settings. While a restore runs, the tray menu shows its live status and speed; choosing Restore from Cloud there reopens the restore window with a restore-in-progress placeholder and the Stop button, and when the restore finishes the open window refreshes its backup list automatically."
+    "version":  "1.2.7",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.2.7/Maple.exe",
+    "sha256":  "20a81f7e42ed61adae71d363fb242f2a893ed020348d30d3bde1486e49999b81",
+    "notes":  "Fix restore hanging forever when a download stalls (e.g. stuck at 2% for half an hour). Added a network watchdog that aborts the active HTTP request after 45 seconds with no data transfer, and rewrote the pack/icon downloader to verify received bytes and resume interrupted downloads with HTTP Range: the partial file is kept, a retry reconnects and continues from where it stopped (server ignoring Range restarts safely from zero), progress includes previously downloaded bytes. Restore now retries a failed package up to 4 times per package with clear log lines and status text, and only then reports a download failure. In a simulated stall-after-half test the watchdog fired at 45 s, the second request resumed with Range, and restore finished in 48 s with all files identical."
 }
