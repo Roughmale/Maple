@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.5",
-    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.2.5/Maple.exe",
-    "sha256":  "b9e6285f800434550b04802dcf3faef9506386f4d322aa2383ceff50e16098ea",
-    "notes":  "Closing the Settings window no longer interrupts cloud backup or restore. Cloud dialogs (backup confirmation, restore window, WebDAV settings) are now owned by the hidden main window instead of the Settings window, so closing Settings leaves them open and operations keep running; the confirm dialog stays if Settings is closed, the restore window keeps downloading/restoring to completion and its backup list refreshes automatically when the operation ends. The tray right-click menu now has cloud controls: it shows the live cloud status and speed while a task runs, Backup to Cloud (becomes Stop Backup while running), and Restore from Cloud (while a restore runs the item opens or reopens the restore window showing progress and Stop). Closing the restore window during a restore still closes immediately and cancels the restore in the background. Restoring while the window was reopened now shows a restore-in-progress placeholder instead of the empty-cloud message."
+    "version":  "1.2.6",
+    "url":  "https://github.com/Roughmale/Maple/releases/download/v1.2.6/Maple.exe",
+    "sha256":  "60db1be21a426e62e2673915f53a67a737197ef65c4352d4a54b886886be11a9",
+    "notes":  "Closing the restore window no longer cancels the restore. The close button (X) or the Close button now only closes the window; a running restore continues in the background to completion (download, extract, overwrite, apply settings) and reports its result in the status line and log. To actually stop a restore use the Stop button inside the restore window or the Stop Restore button in Settings. While a restore runs, the tray menu shows its live status and speed; choosing Restore from Cloud there reopens the restore window with a restore-in-progress placeholder and the Stop button, and when the restore finishes the open window refreshes its backup list automatically."
 }
